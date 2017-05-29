@@ -1,5 +1,5 @@
 ## Node-Red Function to Convert Hex MQTT Payload (#RRGGBB) Into the Expected JSON Payload
-Proved by @linker3000 in issue #19
+Proved by [linker3000](https://github.com/linker3000) in [issue #19](https://github.com/corbanmailloux/esp-mqtt-rgb-led/issues/19)
 
 ```js
 // Convert #RRGGBB hex payload into JSON formatted string for
